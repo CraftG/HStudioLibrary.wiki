@@ -1,4 +1,4 @@
-> xyz.hstudio.hstudiolibrary.json.annotation.LoadJson: 
+> xyz.hstudio.hstudiolibrary.json.annotation.JsonUtils: 
 
 ```
 /**

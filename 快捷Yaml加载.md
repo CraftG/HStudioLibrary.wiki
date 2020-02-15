@@ -1,4 +1,4 @@
-> xyz.hstudio.hstudiolibrary.yaml.annotation.LoadConfig: 
+> xyz.hstudio.hstudiolibrary.yaml.annotation.YamlUtils: 
 
 ```
 /**

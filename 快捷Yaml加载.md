@@ -1,4 +1,4 @@
-> xyz.hstudio.hstudiolibrary.yaml: 
+> xyz.hstudio.hstudiolibrary.yaml.annotation.LoadConfig: 
 
 ```
 /**
@@ -20,7 +20,7 @@ public class Config {
 }
 ```
 
-2.接着，在类中添加需要读的内容，在成员变量前使用@Load注解，并在配置中添加该内容
+2.接着，在类中添加需要读的内容，在成员变量前使用@LoadConfig注解，并在配置中添加该内容
 ```
 /**
 * 加载路径
@@ -31,7 +31,7 @@ String path()
 ```
 public class Config {
 
-    @Load(path = "hello")
+    @LoadConfig(path = "hello")
     public String hello = "你好";
     
 }
